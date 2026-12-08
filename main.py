@@ -11,6 +11,8 @@ Stdlib only. Deterministic: the same sentence, byte-identical, every run.
 
 import os
 
+# One upgrade, one pour: plain oil goes in with the scallions and comes out
+# smoky and golden, and that single drizzle does all the work on the noodles.
 SENTENCE = (
     "Fry sliced scallions in shimmering oil until their edges crisp and "
     "blacken, then drizzle the smoky golden oil over the noodles so each "
